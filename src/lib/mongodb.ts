@@ -1,6 +1,6 @@
 import { MongoClient, Db } from "mongodb";
 
-const uri = "mongodb://localhost:27017";
+const uri = process.env.MONGODB_URI ?? "mongodb://localhost:27017";
 const dbName = "ski-watch";
 
 let client: MongoClient | null = null;
